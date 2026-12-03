@@ -1,12 +1,13 @@
 cask "nativity" do
-  version "1.1.2"
-  sha256 "3508e9ddeb4eaee7b47ddfc277da50b0a8cefb97b686d13a2c35cb20fe3cc975"
+  version "1.2.0"
+  sha256 "0acc95687d08d3c0ac32b8ee11d45f6cb673a446e520183ada7cc37f78ae9237"
 
   url "https://github.com/asitkhanda/nativity-macos-releases/releases/download/v#{version}/Nativity-#{version}.dmg"
   name "Nativity"
   desc "Voice typing in English and 22 Indian languages, on your Mac"
   homepage "https://speaknativity.com/"
 
+  auto_updates true
   depends_on macos: ">= :sequoia"
   depends_on arch: :arm64
 
