@@ -1,6 +1,6 @@
 cask "nativity" do
-  version "1.2.0"
-  sha256 "0acc95687d08d3c0ac32b8ee11d45f6cb673a446e520183ada7cc37f78ae9237"
+  version "1.3.0"
+  sha256 "94874c069bd1c694de2dd7e2f01939222771d3c006bac825fef020826886d5bc"
 
   url "https://github.com/asitkhanda/nativity-macos-releases/releases/download/v#{version}/Nativity-#{version}.dmg"
   name "Nativity"
