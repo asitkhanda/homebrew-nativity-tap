@@ -7,8 +7,13 @@ cask "nativity" do
   desc "Voice typing in English and 22 Indian languages, on your Mac"
   homepage "https://speaknativity.com/"
 
+  livecheck do
+    url :url
+    regex(/^v(\d+(?:\.\d+)+)$/i)
+  end
+
   auto_updates true
-  depends_on macos: ">= :sequoia"
+  depends_on macos: :sequoia
   depends_on arch: :arm64
 
   app "Nativity.app"
